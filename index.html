@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi pagina Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Página Web</h1>
+    </header>
+
+    <nav>
+        <a onclick="mostrarSeccion('Inicio')">Inicio</a>
+        <a onclick="mostrarSeccion('SobreMi')">Sobre Mi</a>
+        <a onclick="mostrarSeccion('contacto')">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section id="Inicio" class="active">
+            <h2>Inicio</h2>
+            <p>Bienvenido a mi página Web</p>
+
+            <img src="hunter.jpeg" alt="Mi imagen" width="1000px" height="500px">
+
+            <br><br>
+
+            <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-gKA5kJbYv9t8XE4XzFBRzp00vx9wYNmfyw&s" target="_blank">Ir a Google</a>
+        </section>
+
+        <!-- Sección Sobre Mi -->
+        <section id="SobreMi">
+            <h2>Sobre Mí</h2>
+            <p>Soy estudiante de Ingeniería en sistemas</p>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <form onsubmit="enviarFormulario(event)">
+                <label>Nombre:</label>
+                <input type="text" id="nombre" required>
+
+                <label>Correo:</label>
+                <input type="email" required>
+
+                <label>Mensaje:</label>
+                <textarea required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+        </section>
+
+        <aside>
+            <h3>Información</h3>
+            <p>Introducción a Sistemas</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>(c) 2026 Mi pagina Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
